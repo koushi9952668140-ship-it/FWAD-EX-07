@@ -25,8 +25,65 @@ Step 6:
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 PROGRAM
+~~~
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header>
+        <h1>My Drawing Studio</h1>
+        <p>Create your imagination on canvas!</p>
+    </header>
+
+    <div class="container">
+
+        <div class="toolbar">
+
+            <h3>Drawing Tools</h3>
+
+            <label>Select Shape</label>
+            <select id="shape">
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+            </select>
+
+            <label>Drawing Color</label>
+            <input type="color" id="color" value="#0000ff">
+
+            <label>Line Width</label>
+            <input type="range" id="width"
+                   min="1" max="20" value="3">
+
+            <button id="erase">Eraser</button>
+            <button id="clear">Clear Canvas</button>
+
+        </div>
+
+        <div class="drawing-area">
+            <h2>Drawing Canvas</h2>
+            <canvas id="canvas" width="700" height="400"></canvas>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Created by: Koushika</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+~~~
 OUTPUT
+<img width="1917" height="873" alt="{A823F21A-C202-4E6B-8C1E-754570C52FF3}" src="https://github.com/user-attachments/assets/c077968f-7f75-4f35-8507-3f4d87661a2b" />
 
 RESULT
 Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
