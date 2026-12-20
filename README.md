@@ -83,7 +83,8 @@ PROGRAM
 </html>
 ~~~
 OUTPUT
-<img width="1917" height="873" alt="{A823F21A-C202-4E6B-8C1E-754570C52FF3}" src="https://github.com/user-attachments/assets/c077968f-7f75-4f35-8507-3f4d87661a2b" />
+<img width="1904" height="931" alt="{9F1676FC-575D-40F7-9690-6D71C19DFD77}" src="https://github.com/user-attachments/assets/9a9da670-6edb-4a80-8873-19a3e068253f" />
+
 
 RESULT
 Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
